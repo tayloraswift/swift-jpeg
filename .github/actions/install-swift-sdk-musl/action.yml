@@ -9,8 +9,8 @@ runs:
         -   name: Install Swift Musl SDK
             shell: bash
             env:
-                SWIFT_VERSION: 6.4.3
-                SWIFT_CHECKSUM: 529e6982974de78793c8348c1459105a772f54b464a51edf074e5b9c4bfe7c73
+                SWIFT_VERSION: 6.4.4
+                SWIFT_CHECKSUM: 3360d7f1266fa76c74dd5ab91faab000486d536b3fcebea7166e36580c398e2c
             run: |
                 SWIFT_SDK_URL="https://download.swift.org/\
                 swift-${SWIFT_VERSION}-release/static-sdk/swift-${SWIFT_VERSION}-RELEASE/\
